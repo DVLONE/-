@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>智慧社区 - 登录页面预览</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            background: linear-gradient(135deg, #1890ff, #36cfc9);
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 0 60px;
+        }
+        
+        .login-container {
+            width: 100%;
+            max-width: 400px;
+        }
+        
+        .login-form {
+            width: 100%;
+        }
+        
+        .logo {
+            text-align: center;
+            font-size: 48px;
+            font-weight: bold;
+            color: #fff;
+            margin-bottom: 100px;
+        }
+        
+        .input-group {
+            position: relative;
+            margin-bottom: 30px;
+        }
+        
+        .input {
+            width: 100%;
+            height: 88px;
+            background: #fff;
+            border-radius: 44px;
+            padding: 0 30px;
+            margin-bottom: 30px;
+            font-size: 28px;
+            border: none;
+        }
+        
+        .code-btn {
+            position: absolute;
+            right: 10px;
+            top: 10px;
+            height: 68px;
+            padding: 0 30px;
+            background: #1890ff;
+            color: #fff;
+            border-radius: 34px;
+            font-size: 24px;
+            border: none;
+            cursor: pointer;
+        }
+        
+        .login-btn {
+            width: 100%;
+            height: 88px;
+            background: #fff;
+            color: #1890ff;
+            border-radius: 44px;
+            font-weight: bold;
+            font-size: 32px;
+            border: none;
+            margin: 40px 0;
+            cursor: pointer;
+        }
+        
+        .tips {
+            text-align: center;
+            color: #fff;
+            font-size: 24px;
+            opacity: 0.8;
+        }
+        
+        .preview-info {
+            background: rgba(255, 255, 255, 0.2);
+            padding: 20px;
+            border-radius: 10px;
+            margin-top: 30px;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <div class="login-container">
+        <div class="login-form">
+            <div class="logo">智慧社区</div>
+            <div class="input-group">
+                <input class="input" placeholder="请输入手机号" type="number" value="13812345678" />
+                <input class="input" placeholder="请输入验证码" type="number" value="123456" />
+                <button class="code-btn">获取验证码</button>
+            </div>
+            <button class="login-btn">登录</button>
+            <div class="tips">登录即同意《用户协议》和《隐私政策》</div>
+            
+            <div class="preview-info">
+                <h3>页面预览说明</h3>
+                <p>这是智慧社区O2O系统的登录页面UI预览。</p>
+                <p>真实运行需要在微信开发者工具或HBuilderX中打开 <code>src</code> 目录。</p>
+                <p>后端API服务运行在 http://localhost:9527</p>
+            </div>
+        </div>
+    </div>
+    
+    <script>
+        document.querySelector('.login-btn').addEventListener('click', function() {
+            alert('登录功能演示：登录成功！\n\n真实环境中将调用API进行登录验证。');
+        });
+        
+        document.querySelector('.code-btn').addEventListener('click', function() {
+            alert('验证码已发送到手机！\n\n真实环境中将调用API发送验证码。');
+        });
+    </script>
+</body>
+</html>
